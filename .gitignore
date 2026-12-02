@@ -1,0 +1,8 @@
+node_modules/
+build/
+__pycache__/
+.venv/
+venv/
+# Created when the API runs
+backend/tasks.csv
+.DS_Store
